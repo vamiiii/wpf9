@@ -1,0 +1,92 @@
+﻿<Page x:Class="WpfApp4.page.Page2"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp4.page"
+      mc:Ignorable="d" 
+      d:DesignHeight="700" d:DesignWidth="1000"
+      Title="Page2">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="10" Background="{DynamicResource SecondaryBackground}">
+            <TextBlock Text="Информация о докторе" Style="{StaticResource InfoHeaderText}"/>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="ФИО: " Style="{StaticResource InfoLabel}"/>
+                <TextBlock Text="{Binding CurrentDoctor.FullName}" Margin="0"/>
+
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Специализация: " Style="{StaticResource InfoLabel}"/>
+                <TextBlock Text="{Binding CurrentDoctor.Specialization}" Margin="0"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="ID: 
+" Style="{StaticResource InfoLabel}"/>
+                <TextBlock Text="{Binding CurrentDoctor.Id}" Margin="0"/>
+            </StackPanel>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Margin="10">
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                <Button Content="Создать пациента" Click="CreatePatient_Click" Style="{StaticResource AddButton}" Width="150"/>
+
+                <Button Content="Начать прием" Click="StartAppointment_Click" Style="{StaticResource CustomButton}"/>
+                <Button Content="Изменить информацию" Click="EditDoctorInfo_Click" Style="{StaticResource CustomButton}"/>
+            </StackPanel>
+
+            <TextBlock Text="Список пациентов:" Style="{StaticResource InfoHeaderText}"/>
+            <ListView ItemsSource="{Binding Patients}" SelectedItem="{Binding SelectedPatient}" MouseDoubleClick="StartAppointment_Click">
+                <ListView.ItemTemplate>
+
+                    <DataTemplate>
+                        <StackPanel Margin="5">
+                            <TextBlock Text="{Binding FullName}" Style="{StaticResource InfoLabel}"/>
+                            <TextBlock Text="{Binding Birthday, StringFormat='Дата рождения: {0}'}"/>
+
+                            <TextBlock Text="{Binding FormattedPhoneNumber, StringFormat='Телефон: {0}'}"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+
+            </ListView>
+        </StackPanel>
+
+        <StatusBar Grid.Row="2">
+            <StatusBarItem>
+                <TextBlock Text="Всего файлов:"/>
+            </StatusBarItem>
+            <StatusBarItem>
+                <TextBlock Text="{Binding SystemInfo.TotalFiles}"/>
+
+            </StatusBarItem>
+            <Separator/>
+            <StatusBarItem>
+                <TextBlock Text="Докторов:"/>
+            </StatusBarItem>
+            <StatusBarItem>
+                <TextBlock Text="{Binding SystemInfo.DoctorsCount}"/>
+
+            </StatusBarItem>
+            <Separator/>
+            <StatusBarItem>
+                <TextBlock Text="Пациентов:"/>
+            </StatusBarItem>
+            <StatusBarItem>
+                <TextBlock Text="{Binding SystemInfo.PatientsCount}"/>
+            </StatusBarItem>
+
+            <Separator/>
+            <StatusBarItem>
+                <Button Content="Выйти" Click="Logout_Click" Style="{StaticResource DeleteButton}" Width="100"/>
+            </StatusBarItem>
+        </StatusBar>
+    </Grid>
+</Page>

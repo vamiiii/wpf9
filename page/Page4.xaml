@@ -1,0 +1,100 @@
+﻿<Page x:Class="WpfApp4.page.Page4"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp4.page"
+      mc:Ignorable="d" 
+      d:DesignHeight="1000" d:DesignWidth="1400"
+      Title="Page4">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Background="{DynamicResource SecondaryBackground}" Margin="0,0,0,10">
+            <TextBlock Text="Информация о пациенте" Style="{StaticResource InfoHeaderText}"/>
+
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="{Binding CurrentPatient.DaysSinceLastAppointment}" Margin="0" FontWeight="Bold" Foreground="{DynamicResource TextPrimary}"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="ФИО: " Style="{StaticResource InfoLabel}"/>
+                <TextBlock Text="{Binding CurrentPatient.FullName}" Margin="0"/>
+
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Дата рождения: " Style="{StaticResource InfoLabel}"/>
+                <TextBlock Text="{Binding CurrentPatient.Birthday}" Margin="0"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Возраст: " Style="{StaticResource InfoLabel}"/>
+                <TextBlock Text="{Binding CurrentPatient.Age}" Margin="0"/>
+                <TextBlock Text=" (" Margin="5,0,0,0"/>
+                <TextBlock Text="{Binding CurrentPatient.LegalStatus}" Margin="0"/>
+                <TextBlock Text=")" Margin="0"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Телефон: " Style="{StaticResource InfoLabel}"/>
+
+                <TextBlock Text="{Binding CurrentPatient.FormattedPhoneNumber}" Margin="0"/>
+            </StackPanel>
+            <Button Content="Изменить информацию о пациенте" Click="EditPatientInfo_Click" HorizontalAlignment="Left" Width="Auto" Style="{StaticResource CustomButton}"/>
+        </StackPanel>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition 
+Width="*"/>
+                <ColumnDefinition Width="10"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0">
+                <TextBlock Text="Новый прием" Style="{StaticResource InfoHeaderText}"/>
+
+                <TextBlock Text="Диагноз:" Style="{StaticResource LabelText}"/>
+                <TextBox Text="{Binding NewAppointment.Diagnosis, UpdateSourceTrigger=PropertyChanged, ValidatesOnDataErrors=True}" Style="{StaticResource MultiLineTextBox}" Width="Auto"/>
+
+                <TextBlock Text="Рекомендации:" Style="{StaticResource LabelText}"/>
+                <TextBox Text="{Binding NewAppointment.Recomendations}" Style="{StaticResource MultiLineTextBox}" Height="80" Width="Auto"/>
+
+                <Button Content="Сохранить прием" Click="SaveAppointment_Click" Height="30" Width="Auto" Style="{StaticResource AddButton}"/>
+            </StackPanel>
+
+
+            <StackPanel Grid.Column="2">
+                <TextBlock Text="История приемов" Style="{StaticResource InfoHeaderText}"/>
+                <ListView ItemsSource="{Binding CurrentPatient.AppointmentStories}" Height="300">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+
+                            <Border Style="{StaticResource ItemBorder}">
+                                <StackPanel>
+                                    <TextBlock Text="{Binding date, StringFormat='Дата: {0}'}" FontWeight="Bold"/>
+
+                                    <TextBlock Text="{Binding DoctorFullName, StringFormat='ФИО доктора: {0}'}"/>
+                                    <TextBlock Text="{Binding Diagnosis, StringFormat='Диагноз: {0}'}" TextWrapping="Wrap"/>
+
+                                    <TextBlock Text="{Binding Recomendations, StringFormat='Рекомендации: {0}'}" TextWrapping="Wrap" FontStyle="Italic"/>
+                                </StackPanel>
+                            </Border>
+
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </StackPanel>
+        </Grid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Назад" Width="100" Click="Back_Click" Style="{StaticResource CustomButton}"/>
+        </StackPanel>
+    </Grid>
+</Page>

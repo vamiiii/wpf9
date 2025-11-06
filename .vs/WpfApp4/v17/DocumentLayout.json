@@ -1,0 +1,441 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\wpf\\WpfApp4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\page\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:page\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\page\\page2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:page\\page2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\page\\page1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:page\\page1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\page\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:page\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\styles\\colors\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:styles\\colors\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\styles\\ui\\statusbar.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:styles\\ui\\statusbar.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\styles\\colors\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:styles\\colors\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\page\\page4.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:page\\page4.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\page\\page3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:page\\page3.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\styles\\ui\\textblock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:styles\\ui\\textblock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\styles\\ui\\textbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:styles\\ui\\textbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\styles\\ui\\border.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:styles\\ui\\border.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\page\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:page\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\json.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:json.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\page\\page3.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:page\\page3.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\page\\page4.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:page\\page4.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\page\\page1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:page\\page1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\styles\\ui\\label.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:styles\\ui\\label.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|D:\\wpf\\WpfApp4\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\styles\\ui\\page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:styles\\ui\\page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|d:\\wpf\\wpfapp4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FCA870F4-14C2-482E-AF22-E187571D3AD7}|WpfApp4.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:23:24.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Page2.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\page\\Page2.xaml",
+              "RelativeDocumentMoniker": "page\\Page2.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\page\\Page2.xaml",
+              "RelativeToolTip": "page\\Page2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:13:31.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LightTheme.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\Styles\\Colors\\LightTheme.xaml",
+              "RelativeDocumentMoniker": "Styles\\Colors\\LightTheme.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\Styles\\Colors\\LightTheme.xaml",
+              "RelativeToolTip": "Styles\\Colors\\LightTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:28:28.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Button.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\Styles\\UI\\Button.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\Button.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\Styles\\UI\\Button.xaml",
+              "RelativeToolTip": "Styles\\UI\\Button.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:39:43.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "login.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\page\\login.xaml",
+              "RelativeDocumentMoniker": "page\\login.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\page\\login.xaml",
+              "RelativeToolTip": "page\\login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:12:20.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Page1.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\page\\Page1.xaml",
+              "RelativeDocumentMoniker": "page\\Page1.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\page\\Page1.xaml",
+              "RelativeToolTip": "page\\Page1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:12:19.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Page4.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\page\\Page4.xaml",
+              "RelativeDocumentMoniker": "page\\Page4.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\page\\Page4.xaml",
+              "RelativeToolTip": "page\\Page4.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:17:05.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "patient.cs",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\page\\patient.cs",
+              "RelativeDocumentMoniker": "page\\patient.cs",
+              "ToolTip": "D:\\wpf\\WpfApp4\\page\\patient.cs",
+              "RelativeToolTip": "page\\patient.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAUwBABAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:03:44.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StatusBar.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\Styles\\UI\\StatusBar.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\StatusBar.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\Styles\\UI\\StatusBar.xaml",
+              "RelativeToolTip": "Styles\\UI\\StatusBar.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T04:01:03.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DarkTheme.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\Styles\\Colors\\DarkTheme.xaml",
+              "RelativeDocumentMoniker": "Styles\\Colors\\DarkTheme.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\Styles\\Colors\\DarkTheme.xaml",
+              "RelativeToolTip": "Styles\\Colors\\DarkTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T04:12:54.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Page3.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\page\\Page3.xaml",
+              "RelativeDocumentMoniker": "page\\Page3.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\page\\Page3.xaml",
+              "RelativeToolTip": "page\\Page3.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:14:44.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:33:13.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TextBlock.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\Styles\\UI\\TextBlock.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\TextBlock.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\Styles\\UI\\TextBlock.xaml",
+              "RelativeToolTip": "Styles\\UI\\TextBlock.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T03:45:40.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Border.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\Styles\\UI\\Border.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\Border.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\Styles\\UI\\Border.xaml",
+              "RelativeToolTip": "Styles\\UI\\Border.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:39:41.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TextBox.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\Styles\\UI\\TextBox.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\TextBox.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\Styles\\UI\\TextBox.xaml",
+              "RelativeToolTip": "Styles\\UI\\TextBox.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-06T04:01:23.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Page3.xaml.cs",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\page\\Page3.xaml.cs",
+              "RelativeDocumentMoniker": "page\\Page3.xaml.cs",
+              "ToolTip": "D:\\wpf\\WpfApp4\\page\\Page3.xaml.cs",
+              "RelativeToolTip": "page\\Page3.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:09:39.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "JSON.cs",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\JSON.cs",
+              "RelativeDocumentMoniker": "JSON.cs",
+              "ToolTip": "D:\\wpf\\WpfApp4\\JSON.cs",
+              "RelativeToolTip": "JSON.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwGQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:39:21.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Page4.xaml.cs",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\page\\Page4.xaml.cs",
+              "RelativeDocumentMoniker": "page\\Page4.xaml.cs",
+              "ToolTip": "D:\\wpf\\WpfApp4\\page\\Page4.xaml.cs",
+              "RelativeToolTip": "page\\Page4.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:10:25.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "doctor.cs",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\page\\doctor.cs",
+              "RelativeDocumentMoniker": "page\\doctor.cs",
+              "ToolTip": "D:\\wpf\\WpfApp4\\page\\doctor.cs",
+              "RelativeToolTip": "page\\doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:05:32.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Page1.xaml.cs",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\page\\Page1.xaml.cs",
+              "RelativeDocumentMoniker": "page\\Page1.xaml.cs",
+              "ToolTip": "D:\\wpf\\WpfApp4\\page\\Page1.xaml.cs",
+              "RelativeToolTip": "page\\Page1.xaml.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAkwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:08:47.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Label.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\Styles\\UI\\Label.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\Label.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\Styles\\UI\\Label.xaml",
+              "RelativeToolTip": "Styles\\UI\\Label.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:39:44.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Page.xaml",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\Styles\\UI\\Page.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\Page.xaml",
+              "ToolTip": "D:\\wpf\\WpfApp4\\Styles\\UI\\Page.xaml",
+              "RelativeToolTip": "Styles\\UI\\Page.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T12:34:08.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Properties\\Settings.settings",
+              "ToolTip": "D:\\wpf\\WpfApp4\\Properties\\Settings.settings",
+              "RelativeToolTip": "Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-11-05T12:38:04.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "D:\\wpf\\WpfApp4\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:38:18.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ThemeHelper.cs",
+              "DocumentMoniker": "D:\\wpf\\WpfApp4\\ThemeHelper.cs",
+              "RelativeDocumentMoniker": "ThemeHelper.cs",
+              "ToolTip": "D:\\wpf\\WpfApp4\\ThemeHelper.cs",
+              "RelativeToolTip": "ThemeHelper.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:38:26.731Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
